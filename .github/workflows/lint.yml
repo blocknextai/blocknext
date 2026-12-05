@@ -30,6 +30,10 @@ jobs:
         with:
           working-directory: ${{ matrix.module }}
 
+      - name: Run tests
+        run: go test ./...
+        working-directory: ${{ matrix.module }}
+
   ui:
     runs-on: ubuntu-latest
     steps:
@@ -46,4 +50,8 @@ jobs:
 
       - name: Run ESLint
         run: bun run lint
+        working-directory: apps/platform
+
+      - name: Build
+        run: bun run build
         working-directory: apps/platform
