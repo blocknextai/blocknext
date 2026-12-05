@@ -30,6 +30,11 @@ jobs:
         with:
           working-directory: ${{ matrix.module }}
 
+      # Docker builds each module without go.work; catch go.mod drift that go.work hides.
+      - name: Check go.mod is tidy without workspace
+        run: GOWORK=off go mod tidy -diff
+        working-directory: ${{ matrix.module }}
+
       - name: Run tests
         run: go test ./...
         working-directory: ${{ matrix.module }}
