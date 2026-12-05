@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.13](https://github.com/blocknextai/blocknext/releases/tag/v0.0.13) - 2026-12-05
+
+### Bug Fixes
+- **platform:** Migrate onNodesChange to @xyflow/react v13 changeset API ([1253da4](https://github.com/blocknextai/blocknext/commit/1253da4f5bfc79690c530b5216ac8672801d40e0))
+
+### Documentation
+- **changelog:** Update for v0.0.12 ([b89ead8](https://github.com/blocknextai/blocknext/commit/b89ead8791f7ba932abcb5a396a7a85f78ab95c4))
+
 ## [0.0.12](https://github.com/blocknextai/blocknext/releases/tag/v0.0.12) - 2026-11-02
 
 ### Refactoring
