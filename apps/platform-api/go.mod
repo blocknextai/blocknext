@@ -16,7 +16,7 @@ require (
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/robfig/cron/v3 v3.0.1
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
-	github.com/valyala/fasthttp v1.80.0
+	github.com/valyala/fasthttp v1.81.0
 )
 
 require (
