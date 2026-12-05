@@ -17,7 +17,6 @@ import {
   ReactFlowProvider,
   Background,
   BackgroundVariant,
-  applyNodeChanges,
 } from '@xyflow/react'
 import '@xyflow/react/dist/style.css'
 import { Loading } from '@/components/shared/loading'
@@ -249,9 +248,9 @@ const FlowCanvas = ({
   const onNodesChange = useCallback(
     (changes) => {
       setNodes((nds) => {
-        const updatedNodes = applyNodeChanges(changes, nds)
+        const updatedNodes = changes.applyTo(nds)
 
-        const hasSignificantChange = changes.some(
+        const hasSignificantChange = [...changes].some(
           (change) =>
             change.type === 'position' ||
             change.type === 'add' ||
