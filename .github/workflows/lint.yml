@@ -26,7 +26,7 @@ jobs:
           cache-dependency-path: ${{ matrix.module }}/go.sum
 
       - name: Run golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           working-directory: ${{ matrix.module }}
 
